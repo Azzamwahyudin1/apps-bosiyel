@@ -17,13 +17,14 @@ export const PARTNERS = [
     tag: "PATNER RESMI IYEL",
     image:
       "https://res.cloudinary.com/dsqr42j4/image/upload/v1785383495/WhatsApp_Image_2026-07-30_at_09.27.39_nn51jr.jpg",
-    contactLink: "https://wa.me/6285246087202",
+    contactLink: "https://wa.me/62882003130966",
   },
   {
     id: 3,
-    name: "",
+    name: "REKAY STORE",
     tag: "PATNER RESMI IYEL",
-    image: "",
+    image:
+      "https://res.cloudinary.com/dsqr42j4/image/upload/v1785421706/copy_of_whatsapp_image_2026-07-30_at_114927_1_iktovw.jpg",
     contactLink: "",
   },
   {
@@ -44,11 +45,10 @@ export const PARTNERS = [
   },
   {
     id: 6,
-    name: "REKAY STORE",
+    name: "",
     tag: "PATNER RESMI IYEL",
-    image:
-      "https://res.cloudinary.com/dsqr42j4/image/upload/v1785421706/copy_of_whatsapp_image_2026-07-30_at_114927_1_iktovw.jpg",
-    contactLink: "https://wa.me/62882003130966",
+    image: "",
+    contactLink: "",
   },
   {
     id: 7,
