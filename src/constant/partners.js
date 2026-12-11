@@ -37,18 +37,19 @@ export const PARTNERS = [
   },
   {
     id: 5,
+    name: "ABAN STORE",
+    tag: "PATNER RESMI IYEL",
+    image:
+      "https://res.cloudinary.com/dsqr42j4/image/upload/v1796997296/WhatsApp_Image_2026-12-11_at_20.46.22_ue4kzm.jpg",
+    contactLink: "http://wa.me/+6288976121019",
+  },
+  {
+    id: 6,
     name: "PAPOY STR",
     tag: "PATNER RESMI IYEL",
     image:
       "https://res.cloudinary.com/dsqr42j4/image/upload/v1785482755/WhatsApp_Image_2026-07-31_at_14.21.03_fccxch.jpg",
     contactLink: "https://whatsapp.com/channel/0029Vb5u4uf6GcGC4jkTUc3K",
-  },
-  {
-    id: 6,
-    name: "",
-    tag: "PATNER RESMI IYEL",
-    image: "",
-    contactLink: "",
   },
   {
     id: 7,
@@ -57,6 +58,7 @@ export const PARTNERS = [
     image: "",
     contactLink: "",
   },
+
   {
     id: 8,
     name: "SLOT KOSONG",
